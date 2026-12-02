@@ -57,8 +57,8 @@ const STEPS = [
       text: "I build responsive interfaces, from guided forms to interactive dashboards.",
     },
     tools: ["HTML", "CSS", "JavaScript", "React", "Vite", "CSS Modules"],
-    proofsFr: ["CV Generator", "Africa Pulse", "Ce portfolio"],
-    proofsEn: ["CV Generator", "Africa Pulse", "This portfolio"],
+    proofsFr: ["Wura", "Africa Pulse", "Ce portfolio"],
+    proofsEn: ["Wura", "Africa Pulse", "This portfolio"],
   },
   {
     id: "system",
@@ -98,9 +98,9 @@ const STEPS = [
       name: "Ship",
       text: "I version my code, test the critical flows and put it online.",
     },
-    tools: ["Git", "GitHub", "Pest", "PHPUnit", "Netlify"],
-    proofsFr: ["DigiMama (14 tests Pest)", "CV Generator et Africa Pulse (en ligne)"],
-    proofsEn: ["DigiMama (14 Pest tests)", "CV Generator and Africa Pulse (live)"],
+    tools: ["Git", "GitHub", "Pest", "PHPUnit", "Netlify", "Vercel"],
+    proofsFr: ["DigiMama (14 tests Pest)", "Wura et Africa Pulse (en ligne)"],
+    proofsEn: ["DigiMama (14 Pest tests)", "Wura and Africa Pulse (live)"],
   },
 ];
 

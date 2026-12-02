@@ -113,20 +113,20 @@ function DigiMamaVisual({ lang }) {
   );
 }
 
-function CvGeneratorVisual({ lang }) {
+function WuraVisual({ lang }) {
   const isFr = lang === "fr";
 
   const steps = [
     { icon: UserRound, label: isFr ? "Formulaire" : "Form" },
     { icon: Layers3, label: isFr ? "Aperçu" : "Preview" },
-    { icon: Sparkles, label: isFr ? "Thème" : "Theme" },
+    { icon: Sparkles, label: isFr ? "Modèle" : "Template" },
     { icon: FileDown, label: "PDF A4" },
   ];
 
   return (
     <div className={styles.systemVisual}>
       <div className={styles.visualHeader}>
-        <span>CV GENERATOR</span>
+        <span>WURA</span>
         <span>FR · EN</span>
       </div>
 
@@ -144,8 +144,8 @@ function CvGeneratorVisual({ lang }) {
       </div>
 
       <div className={styles.visualFooter}>
-        <span>React · Vite · html2pdf</span>
-        <span>{isFr ? "4 thèmes" : "4 themes"}</span>
+        <span>React · Vite · PWA</span>
+        <span>{isFr ? "10 modèles" : "10 templates"}</span>
       </div>
     </div>
   );
@@ -188,7 +188,7 @@ function AfricaPulseVisual({ lang }) {
 const VISUALS = {
   cavi: CaviVisual,
   digimama: DigiMamaVisual,
-  "cv-generator": CvGeneratorVisual,
+  wura: WuraVisual,
   "africa-pulse": AfricaPulseVisual,
 };
 

@@ -641,90 +641,92 @@ export const PROJECTS = [
   },
 
   {
-    id: "cv-generator",
-    title: "CV Generator",
-    category: "Frontend · React",
-    visual: "cv-generator",
+    id: "wura",
+    title: "Wura",
+    category: "Produit · React",
+    visual: "wura",
 
     descFr:
-      "Générer un CV personnalisé avec formulaire multi-étapes, aperçu temps réel, 4 thèmes et export PDF A4 directement dans le navigateur.",
+      "Créateur de CV en ligne pour les étudiants et jeunes diplômés du Bénin : gratuit, sans compte, hors connexion, avec un PDF A4 propre au texte sélectionnable.",
 
     descEn:
-      "Create a personalized resume with a multi-step form, real-time preview, 4 themes and A4 PDF export directly in the browser.",
+      "Online CV builder for students and recent graduates in Benin: free, no account, works offline, with a clean A4 PDF whose text stays selectable.",
 
-    tags: ["React", "Vite", "html2pdf.js"],
+    tags: ["React", "Vite", "CSS Modules", "Vitest"],
 
     type: "personal",
     family: "development",
 
-    roleFr: "Conception et développement frontend",
-    roleEn: "Frontend design and development",
+    roleFr: "Conception produit, design et développement",
+    roleEn: "Product design, UI design and development",
 
     proofFr:
-      "Formulaire → aperçu temps réel → thèmes → export PDF A4",
+      "10 modèles · FR/EN · hors connexion · 279 tests · PDF par impression du navigateur",
 
     proofEn:
-      "Form → real-time preview → themes → A4 PDF export",
+      "10 templates · FR/EN · offline · 279 tests · PDF through browser printing",
 
     caseStudy: {
       contextFr:
-        "CV Generator est une application web qui permet de créer un CV directement dans le navigateur, sans inscription ni installation.",
+        "Wura est né d'une première version, CV Generator, que j'ai repensée comme un vrai produit : un étudiant qui prépare son premier stage n'a souvent ni modèle propre, ni abonnement, ni forfait de données pour travailler longtemps en ligne.",
       contextEn:
-        "CV Generator is a web application that lets users create a CV directly in the browser, without registration or installation.",
+        "Wura grew out of a first version, CV Generator, that I rebuilt as a real product: a student preparing a first internship often has no clean template, no subscription and no data plan to work online for long.",
 
       problemFr:
-        "Comment permettre à un utilisateur de construire son CV tout en gardant le formulaire, l'aperçu et le document exporté cohérents en temps réel ?",
+        "Comment aider quelqu'un à produire un CV lisible, sans compte, sans payer, même avec une connexion lente, sans partir d'une page blanche ?",
       problemEn:
-        "How can users build their CV while keeping the form, live preview, and exported document consistent in real time?",
+        "How can someone produce a readable CV with no account, no payment and a slow connection, without starting from a blank page?",
 
       constraintsFr: [
-        "Création entièrement dans le navigateur",
-        "Aperçu synchronisé avec les données saisies",
-        "Export au format PDF A4",
-        "Prise en charge du français et de l'anglais",
+        "Aucun serveur ni base de données : tout reste dans le navigateur",
+        "Fonctionner hors connexion après une première visite",
+        "Même rendu à l'aperçu et dans le PDF",
+        "Utilisable sur téléphone, en français et en anglais",
       ],
       constraintsEn: [
-        "Entirely browser-based creation",
-        "Preview synchronized with entered data",
-        "A4 PDF export",
-        "French and English support",
+        "No server and no database: everything stays in the browser",
+        "Work offline after a first visit",
+        "Same rendering in the preview and in the PDF",
+        "Usable on a phone, in French and in English",
       ],
 
       decisionFr:
-        "Construire une expérience guidée en plusieurs étapes avec un état partagé entre le formulaire et l'aperçu, puis gérer l'export à partir du rendu final.",
+        "Un modèle est une configuration (ordre des sections et mise en page), pas un composant : en ajouter un ne demande aucun nouveau code. Le PDF passe par l'impression du navigateur, ce qui garde le texte réel et évite une bibliothèque lourde à charger.",
       decisionEn:
-        "Build a guided multi-step experience with shared state between the form and preview, then handle export from the final rendered result.",
+        "A template is a configuration (section order and layout), not a component: adding one needs no new code. The PDF goes through browser printing, which keeps the text real and avoids a heavy library to download.",
 
       implementationFr:
-        "Formulaire en 4 étapes → état partagé → aperçu temps réel → thème → export PDF A4.",
+        "Éditeur en 4 étapes → sauvegarde automatique (localStorage) → aperçu en direct → impression en PDF A4. Photo recadrable, certifications regroupées par organisme, compétences classées par catégorie avec un dictionnaire local, projets phares, vérification avant téléchargement.",
       implementationEn:
-        "4-step form → shared state → live preview → theme → A4 PDF export.",
+        "4-step editor → autosave (localStorage) → live preview → A4 PDF printing. Croppable photo, certifications grouped by issuer, skills sorted by category with a local dictionary, featured projects, a check before download.",
 
       proofFr:
-        "Le projet propose un formulaire guidé en 4 étapes, un aperçu temps réel, 4 thèmes, une gestion de photo et un export PDF A4 en français ou en anglais.",
+        "279 tests (Vitest), 0 violation d'accessibilité avec axe sur 10 pages, 10 modèles vérifiés en vrai Chromium (1 ou 2 pages A4, texte réel). Mon propre CV est produit avec Wura.",
       proofEn:
-        "The project provides a 4-step guided form, live preview, 4 themes, photo handling, and A4 PDF export in French or English.",
+        "279 tests (Vitest), 0 accessibility violations with axe on 10 pages, 10 templates checked in real Chromium (1 or 2 A4 pages, real text). My own CV is made with Wura.",
 
       limitsFr: [
-        "Le rendu PDF dépend du comportement du navigateur et de la bibliothèque d'export.",
-        "Le projet reste entièrement côté navigateur.",
-        "Aucune validation des champs ni sauvegarde : recharger la page efface la saisie.",
+        "Pas encore testé auprès de vrais utilisateurs ni dans un vrai logiciel de tri de CV.",
+        "Les usages locaux (photo, état civil, références) viennent d'un guide, pas d'un sondage de recruteurs : c'est une hypothèse.",
+        "Le pied de page imprimé s'affiche avec Chrome et Edge, pas partout.",
+        "Les tests tactiles sont faits en émulation, pas sur un parc de vrais téléphones.",
       ],
       limitsEn: [
-        "PDF rendering depends on browser behavior and the export library.",
-        "The project remains entirely browser-based.",
-        "No field validation or saving: reloading the page clears the form.",
+        "Not yet tested with real users or in a real applicant-tracking system.",
+        "Local conventions (photo, civil status, references) come from a guide, not from a survey of recruiters: it is a hypothesis.",
+        "The printed footer shows in Chrome and Edge, not everywhere.",
+        "Touch tests were done in emulation, not on a range of real phones.",
       ],
 
       takeawayFr:
-        "Ce projet m'a appris à penser une interface comme un flux de données continu : une modification dans le formulaire doit rester cohérente jusqu'au document final.",
+        "J'ai appris qu'un produit utile se joue dans les détails du quotidien (données mobiles, hors connexion, téléphone) et que dire ce qui n'est pas vérifié fait partie du travail.",
       takeawayEn:
-        "This project taught me to think of an interface as a continuous data flow: a change in the form must remain consistent through to the final document.",
+        "I learned that a useful product is decided in everyday details (mobile data, offline, phone) and that saying what has not been verified is part of the job.",
     },
 
     github: "https://github.com/chanis-hg/cvgen-hg",
-    demo: "https://cvgen-hg.netlify.app",
-    previewUrl: "https://cvgen-hg.netlify.app",
+    demo: "https://wura-cv.vercel.app",
+    previewUrl: "https://wura-cv.vercel.app",
 
     featured: false,
     wip: false,
